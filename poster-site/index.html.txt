@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【講座邀請】意定監護與生前財產規劃 - 11/28</title>
+    
+    <!-- 社交媒體分享設定 (Open Graph) -->
+    <meta property="og:title" content="意定監護與生前財產規劃講座">
+    <meta property="og:description" content="沈淑宜律師(前檢察官)與張律師親臨講座，為您解析法律與愛的延續。">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1473163928189-364b2c4e1135?q=80&w=2070&auto=format&fit=crop">
+    <meta property="og:url" content="">
+    <meta property="og:type" content="website">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@400;600;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    
+    <style>
+        :root {
+            --bg-color: #f9f8f4;
+            --text-main: #2c3e50;
+            --text-light: #5d6d7e;
+            --accent: #bfa37e;
+            --accent-dark: #8c7353;
+            --border-color: #e5e0d8;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Noto Serif TC', serif;
+            line-height: 1.8;
+            background-image: radial-gradient(#e5e0d8 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        .sans-serif {
+            font-family: 'Noto Sans TC', sans-serif;
+        }
+
+        .vertical-text {
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+            letter-spacing: 0.2em;
+            height: 280px;
+            margin: 0 auto;
+        }
+
+        .card-shadow {
+            box-shadow: 0 20px 40px -10px rgba(44, 62, 80, 0.1);
+        }
+
+        .btn-primary {
+            background-color: var(--text-main);
+            color: #fff;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: var(--accent);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px -5px rgba(191, 163, 126, 0.4);
+        }
+
+        .btn-secondary {
+            background-color: white;
+            color: var(--text-main);
+            border: 1px solid var(--border-color);
+            transition: all 0.3s ease;
+        }
+        .btn-secondary:hover {
+            border-color: var(--accent);
+            color: var(--accent-dark);
+            background-color: #fcfbf9;
+        }
+
+        .double-border {
+            border: 1px solid var(--border-color);
+            outline: 1px solid var(--border-color);
+            outline-offset: 4px;
+        }
+
+        /* 簡單的淡入動畫 */
+        .fade-in {
+            animation: fadeIn 1.2s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .delay-100 { animation-delay: 0.2s; }
+        .delay-200 { animation-delay: 0.4s; }
+        .delay-300 { animation-delay: 0.6s; }
+
+        /* 響應式調整 */
+        @media (max-width: 640px) {
+            .double-border {
+                border: none;
+                outline: none;
+                background: transparent;
+                box-shadow: none;
+            }
+            main {
+                padding: 1.5rem !important;
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center sm:py-12">
+
+    <main id="poster-card" class="w-full max-w-2xl bg-white p-8 sm:p-12 relative sm:card-shadow sm:double-border mx-auto fade-in">
+        
+        <!-- 頂部裝飾 -->
+        <div class="absolute top-0 left-0 w-full h-2 bg-[#bfa37e] sm:hidden"></div>
+        <div class="hidden sm:block absolute top-6 left-1/2 transform -translate-x-1/2 w-12 h-1 bg-[#bfa37e]"></div>
+
+        <!-- 1. 標題區 -->
+        <header class="text-center mt-8 mb-10 fade-in">
+            <span class="inline-block py-1 px-3 border border-[#bfa37e] text-[#bfa37e] text-xs tracking-[0.2em] mb-4 rounded-full sans-serif">講座邀請函</span>
+            <h1 class="text-3xl sm:text-4xl font-bold text-[#2c3e50] tracking-widest leading-snug">
+                意定監護契約<br>
+                <span class="text-2xl sm:text-3xl font-normal mt-2 block">與生前財產規劃</span>
+            </h1>
+        </header>
+
+        <!-- 2. 感性引言 + 圖片 -->
+        <section class="flex flex-col sm:flex-row items-center justify-center gap-6 mb-12 fade-in delay-100">
+            <div class="w-full sm:w-1/2 h-64 overflow-hidden rounded-sm">
+                <img src="https://images.unsplash.com/photo-1473163928189-364b2c4e1135?q=80&w=2070&auto=format&fit=crop" alt="Elderly couple" class="w-full h-full object-cover transform hover:scale-105 transition duration-700">
+            </div>
+            <div class="w-full sm:w-1/2 flex justify-center items-center bg-[#fcfbf9] p-4 h-64 rounded-sm">
+                <div class="vertical-text text-base text-[#5d6d7e] leading-loose">
+                    <p>如果有一天　我忘記了您</p>
+                    <p>也忘記了我自己</p>
+                    <p>盼望您　依然守護在身旁</p>
+                    <p class="mt-4 font-bold text-[#2c3e50]">讓我　活得有尊嚴</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 講師名單 -->
+        <section class="mb-12 fade-in delay-200">
+            <div class="text-center mb-6">
+                 <span class="text-[#bfa37e] text-sm tracking-widest sans-serif relative px-4 bg-white z-10">特邀講師</span>
+                 <div class="h-px bg-[#e5e0d8] -mt-2.5"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="p-5 border-l-4 border-[#bfa37e] bg-[#fcfbf9]">
+                    <p class="text-xs text-[#999] mb-1 sans-serif">專業解析</p>
+                    <h3 class="text-xl font-bold tracking-widest text-[#2c3e50] mb-1">沈淑宜 <span class="text-sm font-normal ml-1 text-[#bfa37e]">律師</span></h3>
+                    <p class="text-xs text-[#8c7353] sans-serif">(前檢察官)</p>
+                </div>
+                <div class="p-5 border-l-4 border-[#2c3e50] bg-[#fcfbf9]">
+                    <p class="text-xs text-[#999] mb-1 sans-serif">法律顧問</p>
+                    <h3 class="text-xl font-bold tracking-widest text-[#2c3e50] mb-1">張律師 <span class="text-sm font-normal ml-1 text-[#5d6d7e]">資深律師</span></h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 活動資訊與按鈕 -->
+        <section class="bg-[#f9f8f4] p-6 sm:p-8 rounded-lg mb-10 fade-in delay-300">
+            <!-- 時間 -->
+            <div class="flex items-start gap-4 mb-6">
+                <div class="bg-white p-3 rounded text-center min-w-[70px] shadow-sm">
+                    <span class="block text-xs text-gray-400 uppercase">Nov</span>
+                    <span class="block text-2xl font-bold text-[#2c3e50]">28</span>
+                </div>
+                <div class="flex-1">
+                    <h4 class="text-lg font-bold text-[#2c3e50] mb-1">週五晚上 7:00 – 8:30</h4>
+                    <p class="text-sm text-[#5d6d7e] mb-2">2025年11月28日</p>
+                    <!-- Google Calendar Link -->
+                    <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=意定監護與生前財產規劃講座&dates=20251128T110000Z/20251128T123000Z&details=講師：沈淑宜律師(前檢察官)、張律師%0A地點：寓騰保經&location=彰化市平順二街1號3樓" target="_blank" class="inline-flex items-center text-xs text-[#bfa37e] hover:text-[#8c7353] font-medium sans-serif border border-[#bfa37e] px-2 py-1 rounded hover:bg-[#bfa37e] hover:text-white transition">
+                        <svg class="w-3 h-3 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                        加入行事曆
+                    </a>
+                </div>
+            </div>
+
+            <div class="h-px bg-gray-200 w-full mb-6"></div>
+
+            <!-- 地點 -->
+            <div class="flex items-start gap-4">
+                <div class="mt-1 text-[#bfa37e]">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                </div>
+                <div class="flex-1">
+                    <h4 class="text-lg font-bold text-[#2c3e50]">彰化市平順二街1號3樓</h4>
+                    <p class="text-sm text-[#5d6d7e] mb-2">(寓騰保經)</p>
+                    <!-- Google Maps Link -->
+                    <a href="https://www.google.com/maps/search/?api=1&query=寓騰保經" target="_blank" class="inline-flex items-center text-xs text-[#5d6d7e] hover:text-[#2c3e50] underline sans-serif">
+                        開啟 Google 地圖導航
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. 底部報名 CTA -->
+        <footer class="text-center space-y-4 fade-in delay-300">
+            <a href="https://forms.gle/tx4NUrK9UXomqxYU8" target="_blank" class="btn-primary w-full sm:w-auto inline-block px-12 py-4 rounded-full text-base tracking-[0.2em] sans-serif font-medium shadow-lg">
+                立即線上報名
+            </a>
+            
+            <!-- 輔助按鈕區 -->
+            <div class="flex justify-center gap-4 pt-4">
+                <button onclick="downloadPoster()" class="text-xs text-gray-400 hover:text-gray-600 flex items-center gap-1">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                    下載為圖片
+                </button>
+            </div>
+
+            <div class="text-xs text-[#999] sans-serif mt-6 pt-6 border-t border-dashed border-gray-200">
+                <p>主辦單位：寓騰保經 | 報名專線：04-7636193</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <script>
+        function downloadPoster() {
+            const element = document.getElementById('poster-card');
+            // 暫時修改按鈕文字提示使用者
+            const btnIcon = event.currentTarget.querySelector('svg');
+            const originalText = event.currentTarget.innerText;
+            
+            event.currentTarget.innerText = "製作中...";
+            
+            html2canvas(element, {
+                scale: 2, // 提高解析度
+                useCORS: true, // 允許跨域圖片
+                backgroundColor: '#ffffff',
+            }).then(canvas => {
+                const link = document.createElement('a');
+                link.download = '意定監護講座_邀請函.png';
+                link.href = canvas.toDataURL('image/png');
+                link.click();
+                
+                // 恢復按鈕
+                event.target.innerText = originalText;
+                event.target.prepend(btnIcon);
+            }).catch(err => {
+                console.error("截圖失敗:", err);
+                alert("圖片生成失敗，請嘗試手動截圖。");
+                event.target.innerText = originalText;
+            });
+        }
+    </script>
+</body>
+</html>
